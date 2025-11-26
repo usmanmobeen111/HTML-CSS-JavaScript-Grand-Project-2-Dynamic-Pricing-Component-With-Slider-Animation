@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.wrapper {
+  max-width: 520px;
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.pricing-card {
+  background: white;
+  padding: 35px;
+  border-radius: 22px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.07);
+}
+
+.plan-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.option {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: .95rem;
+  cursor: pointer;
+  color: #444;
+  transition: .3s;
+}
+
+.option input {
+  accent-color: #4f46e5;
+}
+
+.option:hover {
+  color: #4f46e5;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.plan-name {
+  font-size: 1.6rem;
+  transition: color .4s ease;
+}
+
+.badge {
+  background: #4f46e5;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: .85rem;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 20px 0;
+  transition: transform .3s ease;
+}
+
+.currency { font-size: 1.8rem; }
+.per { font-size: 1.1rem; color: #555; }
+
+.features {
+  list-style: none;
+}
+
+.features li {
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+  color: #111;
+}
+
+.feat {
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: opacity .3s, transform .3s;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cta-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 28px;
+  background: #4f46e5;
+  border: none;
+  color: white;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.cta-btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+footer {
+  text-align: center;
+  margin-top: 22px;
+  color: #666;
+  font-size: .9rem;
+}

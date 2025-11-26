@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Pricing — Radio Buttons</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <h1 class="title">Dynamic Pricing Component</h1>
+    <p class="subtitle">Choose your plan & watch the UI respond instantly.</p>
+
+    <div class="pricing-card">
+      
+      <div class="plan-selector">
+        <label class="option">
+          <input type="radio" name="plan" value="1" checked>
+          Starter
+        </label>
+
+        <label class="option">
+          <input type="radio" name="plan" value="2">
+          Pro
+        </label>
+
+        <label class="option">
+          <input type="radio" name="plan" value="3">
+          Team
+        </label>
+
+        <label class="option">
+          <input type="radio" name="plan" value="4">
+          Business
+        </label>
+
+        <label class="option">
+          <input type="radio" name="plan" value="5">
+          Enterprise
+        </label>
+      </div>
+
+      <div class="header-row">
+        <h2 class="plan-name">Starter</h2>
+        <span class="badge">Best Value</span>
+      </div>
+
+      <h3 class="price">
+        <span class="currency">$</span>
+        <span id="priceValue">12</span>
+        <span class="per">/mo</span>
+      </h3>
+
+      <ul class="features">
+        <li><i class="fa-solid fa-check"></i> Basic Dashboard</li>
+        <li><i class="fa-solid fa-check"></i> Email Support</li>
+
+        <li id="proFeature" class="feat hidden">
+          <i class="fa-solid fa-check"></i> Advanced Analytics
+        </li>
+
+        <li id="premiumFeature" class="feat hidden">
+          <i class="fa-solid fa-check"></i> Unlimited Projects
+        </li>
+      </ul>
+
+      <button class="cta-btn">Get Started</button>
+    </div>
+
+    <footer>Created by <strong>Usman</strong></footer>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
